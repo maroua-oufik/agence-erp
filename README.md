@@ -6,18 +6,17 @@ Application full-stack permettant à une agence web de gérer ses clients, devis
 
 ---
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```text
 agence-erp/
 ├── backend/          → API REST (Node.js/Express, architecture MVC)
-├── frontend/          → Application React (Vite, Tailwind CSS)
-└── docs/              → Cahier des charges, MCD/MLD, UML, planning, doc API
+└──frontend/          → Application React (Vite, Tailwind CSS)
 ```
 
 ---
 
-## 🚀 Installation et démarrage
+## Installation et démarrage
 
 ### Prérequis
 
@@ -56,7 +55,7 @@ Ouvrez http://localhost:5173
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 Le dossier `docs/` contient :
 
@@ -72,7 +71,7 @@ Le dossier `docs/` contient :
 
 ---
 
-## 🔐 Sécurité
+## Sécurité
 
 - Authentification par JWT (jetons signés, expiration configurable)
 - Mots de passe hashés avec bcrypt
@@ -84,7 +83,7 @@ Le dossier `docs/` contient :
 
 ---
 
-## 🧩 Fonctionnalités principales
+## Fonctionnalités principales
 
 - Authentification JWT avec rôles Admin / Employé
 - Gestion des clients (CRUD, recherche)
